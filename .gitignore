@@ -1,0 +1,5 @@
+# Local state written when the installer runs from this folder
+logs/
+settings.json
+*.log
+src/excludes.txt

@@ -1,0 +1,80 @@
+# Example excludes list: files and folders NOT to back up.
+#
+# To make your own, copy this file to src\excludes.txt (not tracked by git) and
+# edit it before installing. Without src\excludes.txt, the installer uses this
+# example. After installing, edit excludes.txt in the install folder instead;
+# the installer never overwrites that one.
+#
+# One rule per line, paths relative to your home folder. A leading "/" means
+# "at the top of the home folder"; "**" means "everything inside". Lines
+# starting with # are ignored. Matching is case-sensitive: *.iso does not match
+# FILE.ISO.
+
+# Windows profile files (locked by Windows or machine-specific)
+NTUSER.DAT*
+ntuser.dat*
+ntuser.ini
+UsrClass.dat*
+usrclass.dat*
+/AppData/Local/**
+/AppData/LocalLow/**
+/AppData/Roaming/rclone/**
+/Application Data/**
+/Local Settings/**
+/Cookies/**
+/Recent/**
+/NetHood/**
+/PrintHood/**
+/SendTo/**
+/Start Menu/**
+/Templates/**
+/My Documents/**
+
+# OneDrive folders (already in the cloud)
+/OneDrive/**
+/OneDrive - */**
+
+# Editor extensions and caches (reinstalled / rebuilt automatically)
+/.vscode/extensions/**
+/.vscode-insiders/extensions/**
+/AppData/Roaming/Code*/Cache/**
+/AppData/Roaming/Code*/CachedData/**
+/AppData/Roaming/Code*/CachedExtensionVSIXs/**
+/AppData/Roaming/Code*/Code Cache/**
+/AppData/Roaming/Code*/GPUCache/**
+/AppData/Roaming/Code*/logs/**
+/AppData/Roaming/Code*/Service Worker/**
+
+# Developer caches and build output (can be re-created)
+node_modules/**
+.venv/**
+__pycache__/**
+target/**
+build/**
+dist/**
+/.gradle/**
+/.m2/**
+/.nuget/**
+/.npm/**
+/.cache/**
+
+# Large disk images
+*.vhdx
+*.vmdk
+*.iso
+
+# Temp and lock files
+*.tmp
+*.tmp.*
+~$*
+*.lock
+*.ipc
+Thumbs.db
+desktop.ini
+
+# Your own rules (remove the # to use one)
+# /Downloads/**                  a whole top-level folder
+# /Videos/**
+# /Documents/old-projects/**     a folder inside another
+# *.mkv                          every file of a type, anywhere
+# /Desktop/*.zip                 a type, only in one folder
